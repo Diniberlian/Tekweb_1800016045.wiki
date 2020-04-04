@@ -23,7 +23,7 @@ Instalasi Angular
 
 •gunakan: cd tekwebNIM
 
-•Kemudian akan menampilkan localhost:2400
+•Kemudian akan menampilkan localhost:4200
 
 •Cek localhost pada web browser
 
